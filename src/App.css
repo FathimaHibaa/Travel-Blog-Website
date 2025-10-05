@@ -1,0 +1,13 @@
+.speaker-card:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    display: flex;
+    flex-direction: column;
+  }
+  .speaker-card {
+    width: 100%;
+  }
+}
